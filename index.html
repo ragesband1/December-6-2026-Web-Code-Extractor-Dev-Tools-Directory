@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Code Extractor & Dev Tools Directory</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        cyber: {
+                            bg: '#070b14',
+                            card: '#0f172a',
+                            border: '#1e293b',
+                            accent: '#00f0ff',
+                            purple: '#7000ff',
+                            pink: '#ff007f',
+                            green: '#00ff66',
+                            gold: '#ffd700'
+                        }
+                    },
+                    fontFamily: {
+                        mono: ['Fira Code', 'Courier New', 'monospace'],
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome & Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            background-color: #050811;
+            color: #e2e8f0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .neon-border-cyan {
+            box-shadow: 0 0 12px rgba(0, 240, 255, 0.25);
+            border: 1px solid rgba(0, 240, 255, 0.4);
+        }
+        .neon-border-purple {
+            box-shadow: 0 0 12px rgba(112, 0, 255, 0.25);
+            border: 1px solid rgba(112, 0, 255, 0.4);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 7px;
+            height: 7px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #080c18;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 4px;
+            border: 1px solid #00f0ff;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00f0ff;
+        }
+
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-cyan-500 selection:text-black">
+
+    <!-- TOP NAVIGATION -->
+    <header class="sticky top-0 z-40 glass-panel border-b border-cyan-500/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-cyan-500/10 border border-cyan-400 flex items-center justify-center neon-border-cyan">
+                    <i class="fa-solid fa-code-branch text-cyan-400 text-lg"></i>
+                </div>
+                <div>
+                    <h1 class="font-black text-lg tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500">
+                        CODE-EXTRACTOR <span class="text-white">DIRECTORY</span>
+                    </h1>
+                    <p class="text-[10px] text-cyan-400 font-mono tracking-widest uppercase">Verified Tools, Search Terms & SPA Guides</p>
+                </div>
+            </div>
+
+            <!-- Header Quick Stats -->
+            <div class="hidden sm:flex items-center gap-4 text-xs font-mono">
+                <span class="px-3 py-1 rounded-full bg-cyan-950/60 border border-cyan-500/40 text-cyan-300">
+                    <i class="fa-solid fa-link text-xs mr-1"></i> 3 Direct Tools
+                </span>
+                <span class="px-3 py-1 rounded-full bg-purple-950/60 border border-purple-500/40 text-purple-300">
+                    <i class="fa-solid fa-magnifying-glass text-xs mr-1"></i> 10 Copyable Searches
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN BODY -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow space-y-10">
+
+        <!-- HERO & QUICK URL TESTER -->
+        <section class="glass-panel rounded-2xl p-6 sm:p-8 border border-cyan-500/30 relative overflow-hidden">
+            <div class="absolute -top-24 -right-24 w-80 h-80 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="space-y-4 max-w-3xl">
+                <span class="px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono inline-flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved"></i> LEGIT CODE VIEWER DIRECTORY & GUIDE
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">
+                    Paano Makita ang Code ng Link: <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-500">
+                        Websites, Lovable.dev, Base44 & React SPAs
+                    </span>
+                </h2>
+                <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                    Nakalista rito ang lahat ng **tunay at lehitimong mga websites**, **search queries**, at **step-by-step guides** para ma-inspect o ma-extract ang HTML, CSS, JavaScript, at bundled source code ng kahit anong website link.
+                </p>
+            </div>
+
+            <!-- Quick View-Source Generator Bar -->
+            <div class="mt-6 pt-6 border-t border-slate-800 space-y-3">
+                <label class="text-xs font-mono text-cyan-400 font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-bolt"></i> QUICK BROWSER TEST (Prefix View-Source Generator)
+                </label>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <input type="url" id="quickUrlInput" placeholder="Paste link here (e.g., https://example.com)" class="flex-grow px-4 py-3 bg-slate-950 border border-slate-700 rounded-xl text-white text-xs font-mono focus:outline-none focus:border-cyan-400">
+                    <button onclick="generateViewSourceUrl()" class="px-6 py-3 bg-gradient-to-r from-cyan-500 to-blue-600 text-black font-extrabold text-xs rounded-xl hover:brightness-125 transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-arrow-right-to-bracket"></i> Generate View-Source Link
+                    </button>
+                </div>
+                <div id="quickResultArea" class="hidden p-3 bg-slate-950 rounded-xl border border-cyan-500/40 text-xs font-mono text-slate-300 flex items-center justify-between gap-3">
+                    <span id="quickGeneratedLinkText" class="truncate text-cyan-300"></span>
+                    <button onclick="copyGeneratedUrl()" class="px-3 py-1.5 bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 rounded-lg hover:bg-cyan-500/30 whitespace-nowrap">
+                        <i class="fa-solid fa-copy"></i> Copy Link
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 1: DIRECT EXTERNAL CODE VIEWER WEBSITES -->
+        <section class="space-y-4">
+            <div class="flex justify-between items-center">
+                <div>
+                    <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-globe text-cyan-400"></i> Verified External Code Viewer Websites
+                    </h3>
+                    <p class="text-xs text-slate-400">I-click ang mga link na ito para buksan ang online HTML/Script fetcher tools.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <!-- Tool 1 -->
+                <div class="glass-panel rounded-xl p-5 border border-slate-800 hover:border-cyan-400 transition space-y-3">
+                    <div class="flex justify-between items-start">
+                        <span class="w-8 h-8 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center font-bold text-sm">1</span>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">Free Online Tool</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-base">ViewSource.net</h4>
+                        <p class="text-xs text-slate-400 mt-1">Directly fetches and formats raw HTML source code of public URLs without browser blocking.</p>
+                    </div>
+                    <a href="https://viewsource.net/" target="_blank" rel="noopener noreferrer" class="w-full py-2 bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 rounded-lg text-xs font-bold font-mono flex items-center justify-center gap-2 transition">
+                        Open ViewSource.net <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Tool 2 -->
+                <div class="glass-panel rounded-xl p-5 border border-slate-800 hover:border-purple-400 transition space-y-3">
+                    <div class="flex justify-between items-start">
+                        <span class="w-8 h-8 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center font-bold text-sm">2</span>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">HTML Inspect</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-base">ViewPageSource.online</h4>
+                        <p class="text-xs text-slate-400 mt-1">Simple web tool to view source code, CSS tags, and meta information of target web addresses.</p>
+                    </div>
+                    <a href="https://viewpagesource.online/" target="_blank" rel="noopener noreferrer" class="w-full py-2 bg-purple-500/10 hover:bg-purple-500/20 text-purple-300 border border-purple-500/30 rounded-lg text-xs font-bold font-mono flex items-center justify-center gap-2 transition">
+                        Open ViewPageSource.online <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Tool 3 -->
+                <div class="glass-panel rounded-xl p-5 border border-slate-800 hover:border-pink-400 transition space-y-3">
+                    <div class="flex justify-between items-start">
+                        <span class="w-8 h-8 rounded-lg bg-pink-500/10 text-pink-400 flex items-center justify-center font-bold text-sm">3</span>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">DOM Viewer</span>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-base">View-Page-Source.com</h4>
+                        <p class="text-xs text-slate-400 mt-1">Fetches full webpage HTML code structure and downloadable assets from live links.</p>
+                    </div>
+                    <a href="https://www.view-page-source.com/" target="_blank" rel="noopener noreferrer" class="w-full py-2 bg-pink-500/10 hover:bg-pink-500/20 text-pink-300 border border-pink-500/30 rounded-lg text-xs font-bold font-mono flex items-center justify-center gap-2 transition">
+                        Open View-Page-Source.com <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: COPYABLE SEARCH QUERIES -->
+        <section class="space-y-4">
+            <div>
+                <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-magnifying-glass text-purple-400"></i> Targeted Google & YouTube Search Queries
+                </h3>
+                <p class="text-xs text-slate-400">I-click ang **Copy Query** button para i-paste agad sa Google o YouTube search bar.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="searchQueriesContainer">
+                <!-- Search items injected dynamically -->
+            </div>
+        </section>
+
+        <!-- SECTION 3: FRAMEWORK GUIDES (LOVABLE, BASE44, SPAs) -->
+        <section class="space-y-4">
+            <div>
+                <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-layer-group text-emerald-400"></i> Step-by-Step Guides for Modern AI Platforms & SPAs
+                </h3>
+                <p class="text-xs text-slate-400">Bakit tila walang HTML/CSS sa `view-source:` ng Lovable.dev o Base44, at paano ito makikita nang tama.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Guide 1: Lovable.dev -->
+                <div class="glass-panel rounded-xl p-6 border border-slate-800 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-pink-500/20 text-pink-400 flex items-center justify-center font-bold">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white text-base">Lovable.dev Code Access Guide</h4>
+                            <p class="text-[11px] text-pink-400 font-mono">React + Tailwind CSS Bundle Architecture</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 list-disc list-inside leading-relaxed">
+                        <li>**Bakit walang hiwalay na `.html` at `.css`?** Ang Lovable ay gumagamit ng React (`.tsx`) at Tailwind CSS na nakakabit sa JavaScript DOM.</li>
+                        <li>**Kung Sarili Mong Project:** Pumunta sa dashboard ng app sa Lovable, i-click ang **Code Mode / Dev Mode**, at gamitin ang **Download Codebase / GitHub Sync**.</li>
+                        <li>**Kung Live Link:** Buksan ang Developer Tools (`F12`), pumunta sa **Sources** tab, at i-expand ang `webpack://` o `src/` folder para makita ang original React components.</li>
+                    </ul>
+                </div>
+
+                <!-- Guide 2: Base44 -->
+                <div class="glass-panel rounded-xl p-6 border border-slate-800 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-cyan-500/20 text-cyan-400 flex items-center justify-center font-bold">
+                            <i class="fa-solid fa-cube"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white text-base">Base44 Code Export Guide</h4>
+                            <p class="text-[11px] text-cyan-400 font-mono">App Dashboard & GitHub Export Bridges</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 list-disc list-inside leading-relaxed">
+                        <li>**Project Dashboard Code Tab:** Sa dashboard ng Base44, i-click ang **Code** tab para i-browse ang buong live file tree.</li>
+                        <li>**Export to ZIP / GitHub:** Pwedeng i-click ang Export options sa app settings para makuha ang malinis na project ZIP file.</li>
+                        <li>**Open-Source Chrome Extensions:** Gamitin ang mga community tool tulad ng *Base44 Code Downloader* o *Push44* sa GitHub para i-export ang workspace files.</li>
+                    </ul>
+                </div>
+
+                <!-- Guide 3: DevTools Inspect Blocked Pages -->
+                <div class="glass-panel rounded-xl p-6 border border-slate-800 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold">
+                            <i class="fa-solid fa-lock-open"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white text-base">Bypass Blocked Right-Click / Inspect</h4>
+                            <p class="text-[11px] text-purple-400 font-mono">DevTools Shortcut & DOM Extraction</p>
+                        </div>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 list-disc list-inside leading-relaxed">
+                        <li>**Paggamit ng Direct Menu:** Huwag umasa sa right-click. Pumunta sa Chrome Menu (`⋮`) -> **More Tools** -> **Developer Tools**.</li>
+                        <li>**Copy Rendered HTML:** Sa `Elements` tab ng DevTools, i-right click ang `<html>` tag at piliin ang **Copy** -> **Copy outerHTML**.</li>
+                        <li>**Console Copy Command:** I-paste ang `copy(document.documentElement.outerHTML)` sa Console tab para direktang ma-copy sa clipboard.</li>
+                    </ul>
+                </div>
+
+                <!-- Guide 4: Bookmarklets & Curl Command -->
+                <div class="glass-panel rounded-xl p-6 border border-slate-800 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold">
+                            <i class="fa-solid fa-terminal"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white text-base">Terminal & Bookmarklet Commands</h4>
+                            <p class="text-[11px] text-emerald-400 font-mono">Raw HTML Fetching</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <p class="text-xs text-slate-400">Terminal Command (cURL):</p>
+                        <div class="p-2.5 bg-slate-950 rounded-lg border border-slate-800 text-[11px] font-mono text-emerald-300 flex justify-between items-center">
+                            <code>curl -sL "https://example.com"</code>
+                            <button onclick="copySnippet('curl -sL \"https://example.com\"')" class="text-xs text-slate-400 hover:text-cyan-400"><i class="fa-solid fa-copy"></i></button>
+                        </div>
+                        <p class="text-xs text-slate-400">JavaScript Console Copy Command:</p>
+                        <div class="p-2.5 bg-slate-950 rounded-lg border border-slate-800 text-[11px] font-mono text-cyan-300 flex justify-between items-center">
+                            <code>copy(document.documentElement.outerHTML)</code>
+                            <button onclick="copySnippet('copy(document.documentElement.outerHTML)')" class="text-xs text-slate-400 hover:text-cyan-400"><i class="fa-solid fa-copy"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-800 bg-slate-950/80 py-6 text-center text-xs text-slate-500 font-mono">
+        <p>Web Code Extractor & Dev Tools Directory &copy; 2026. Built for Web Research & Inspection.</p>
+    </footer>
+
+    <!-- TOAST NOTIFICATION CONTAINER -->
+    <div id="toastContainer" class="fixed bottom-6 right-6 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        const searchQueriesData = [
+            {
+                title: "View Source via URL Prefix",
+                query: "view-source url chrome",
+                desc: "Hahanapin ang paraan ng paglalagay ng view-source: sa address bar."
+            },
+            {
+                title: "Inspect Blocked Web Page",
+                query: "how to inspect element when right click is disabled chrome",
+                desc: "Mga paraan para mag-DevTools kahit may script na nag-b-block ng right click."
+            },
+            {
+                title: "Lovable Code Files Access",
+                query: "lovable view code editor files",
+                desc: "Mahanap ang opisyal na tutorial para sa code view at file tree ng Lovable.dev."
+            },
+            {
+                title: "Base44 Code Tab & ZIP Export",
+                query: "base44 code tab view files export",
+                desc: "Mga hakbang sa pag-export ng project files mula sa Base44 dashboard."
+            },
+            {
+                title: "Inspect Single Page Application DOM",
+                query: "inspect single page application dom chrome devtools",
+                desc: "Paano makita ang rendered HTML ng React/Vue SPAs sa DevTools."
+            },
+            {
+                title: "Fetch Source Maps in DevTools",
+                query: "chrome devtools sources tab inspect javascript bundle sourcemap",
+                desc: "Mahanap ang orihinal na unminified source code gamit ang JavaScript sourcemaps."
+            },
+            {
+                title: "cURL Terminal HTML Fetching",
+                query: "curl get html source code url",
+                desc: "Paggamit ng terminal para makuha ang raw server response ng link."
+            },
+            {
+                title: "Base44 GitHub Code Downloader",
+                query: "base44-code-downloader Chrome extension github",
+                desc: "Open-source extensions para sa pag-download ng Base44 files."
+            }
+        ];
+
+        function renderSearchQueries() {
+            const container = document.getElementById('searchQueriesContainer');
+            container.innerHTML = searchQueriesData.map((item, index) => `
+                <div class="glass-panel rounded-xl p-4 border border-slate-800 flex flex-col justify-between space-y-3 hover:border-purple-500/40 transition">
+                    <div>
+                        <div class="flex justify-between items-start">
+                            <h4 class="font-bold text-white text-sm">${item.title}</h4>
+                            <span class="text-[10px] font-mono text-cyan-400 bg-cyan-950 px-2 py-0.5 rounded">Query #${index + 1}</span>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-1">${item.desc}</p>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 p-2 bg-slate-950 rounded-lg border border-slate-800">
+                        <code class="text-xs font-mono text-purple-300 truncate">${item.query}</code>
+                        <div class="flex gap-1">
+                            <button onclick="copySnippet('${item.query}')" class="px-2.5 py-1 bg-purple-500/20 hover:bg-purple-500/30 text-purple-300 rounded text-[10px] font-mono transition">
+                                <i class="fa-solid fa-copy"></i> Copy Query
+                            </button>
+                            <a href="https://www.google.com/search?q=${encodeURIComponent(item.query)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 rounded text-[10px] font-mono transition">
+                                <i class="fa-solid fa-magnifying-glass"></i> Search Google
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function generateViewSourceUrl() {
+            const input = document.getElementById('quickUrlInput').value.trim();
+            if (!input) {
+                showToast("Mag-enter muna ng valid URL!");
+                return;
+            }
+
+            let cleanUrl = input;
+            if (!cleanUrl.startsWith('http://') && !cleanUrl.startsWith('https://')) {
+                cleanUrl = 'https://' + cleanUrl;
+            }
+
+            const generated = `view-source:${cleanUrl}`;
+            document.getElementById('quickGeneratedLinkText').innerText = generated;
+            document.getElementById('quickResultArea').classList.remove('hidden');
+            showToast("View-Source Link Generated!");
+        }
+
+        function copyGeneratedUrl() {
+            const text = document.getElementById('quickGeneratedLinkText').innerText;
+            copySnippet(text);
+        }
+
+        function copySnippet(text) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+            showToast("Copied to clipboard!");
+        }
+
+        function showToast(msg) {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = 'glass-panel neon-border-cyan px-4 py-2.5 rounded-xl text-xs font-mono text-cyan-300 shadow-xl flex items-center gap-2 pointer-events-auto transition-all duration-300 opacity-0 translate-y-2';
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-cyan-400"></i> ${msg}`;
+            
+            container.appendChild(toast);
+            setTimeout(() => toast.classList.remove('opacity-0', 'translate-y-2'), 10);
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        window.onload = function() {
+            renderSearchQueries();
+        };
+    </script>
+</body>
+</html>
